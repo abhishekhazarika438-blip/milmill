@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Milmill</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Quicksand', sans-serif;
+    min-height:100vh;
+    background: linear-gradient(135deg,#ffd8c2,#ffd1dc,#ffe6f0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    color:#5b3a42;
+}
+
+/* floating decorations */
+.flower, .teddy{
+    position:fixed;
+    font-size:35px;
+    opacity:0.8;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0px);}
+    50%{transform:translateY(-15px);}
+}
+
+.fl1{left:30px; top:60px;}
+.fl2{left:40px; bottom:100px;}
+.fl3{right:30px; top:90px;}
+.fl4{right:40px; bottom:100px;}
+
+.t1{left:20px; top:45%;}
+.t2{right:20px; top:45%;}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    text-align:center;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:scale(0.95);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+h1{
+    font-family:'Dancing Script', cursive;
+    font-size:3rem;
+    margin-bottom:25px;
+    color:#d46a92;
+}
+
+input{
+    padding:14px;
+    width:220px;
+    border:none;
+    border-radius:15px;
+    text-align:center;
+    font-size:18px;
+    outline:none;
+    background:#fff5f8;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:15px;
+    background:#f7a8b8;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#ec8fa7;
+    transform:scale(1.05);
+}
+
+#letterPage{
+    display:none;
+    text-align:left;
+    line-height:1.8;
+    font-size:18px;
+    white-space:pre-line;
+}
+
+.signature{
+    margin-top:30px;
+    text-align:right;
+    font-family:'Dancing Script', cursive;
+    font-size:2rem;
+    color:#d46a92;
+}
+</style>
+</head>
+<body>
+
+<div class="flower fl1">🌷</div>
+<div class="flower fl2">🌷</div>
+<div class="flower fl3">🌷</div>
+<div class="flower fl4">🌷</div>
+
+<div class="teddy t1">🧸</div>
+<div class="teddy t2">🧸</div>
+
+<div class="container">
+
+    <div id="passcodePage">
+        <h1>For Milmill</h1>
+        <input type="password" id="passcode" placeholder="Enter passcode">
+        <br>
+        <button onclick="checkPasscode()">Open 💌</button>
+        <p id="error" style="color:red; margin-top:15px;"></p>
+    </div>
+
+    <div id="letterPage">
+Mamuulll!!!
+
+You’ve become someone really special to me, hetu jega toi loi ei loli nd ofc moi ji bhbilu hetue hol ge……..And obv someone who makes my days brighter and my heart happier. Mon tu bhl lge oo tur lgt pati thkile, jetiya ei tur lgt moi ktha pati thku I feel something beautiful growing inside me.
+
+I don’t want to keep these feelings hidden anymore… ik toiu jano but I really love you, and I’d love to make our bond even more special.
+
+Soooo mamullll now coming directly straight to the point nd I promise tuk moi ketiyao regret koribo nidu.
+
+So mamullll tum meri banogi kya 👉🏼👈🏼?
+
+<div class="signature">
+From your "Bulb" 💗
+</div>
+    </div>
+
+</div>
+
+<script>
+function checkPasscode(){
+    const code=document.getElementById("passcode").value;
+    if(code==="0205"){
+        document.getElementById("passcodePage").style.display="none";
+        document.getElementById("letterPage").style.display="block";
+    }else{
+        document.getElementById("error").innerText="Wrong passcode 💔";
+    }
+}
+</script>
+
+</body>
+</html>
